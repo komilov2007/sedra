@@ -1,6 +1,6 @@
 import { memo } from 'react';
 import { Link, NavLink } from 'react-router-dom';
-import Logo from '../assets/Logo.png';
+import Logo from '../assets/logo.png';
 import { SlBasket } from 'react-icons/sl';
 import { CiHeart } from 'react-icons/ci';
 

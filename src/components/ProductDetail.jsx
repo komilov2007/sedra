@@ -8,7 +8,7 @@ export default function ProductDetail() {
   const product = products.find((p) => p.id == id);
 
   if (!product) {
-    return <p className="text-center py-10 text-xl">Product not found 😢</p>;
+    return <p className="text-center py-10 text-xl">Product not found </p>;
   }
 
   return (
